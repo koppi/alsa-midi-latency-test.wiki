@@ -3,7 +3,6 @@ For benchmarking results see "Pages" on the right side of this page.
 ## User Experiences - Archive
 
 #### 2015
- * [Elia - MIDI PCI card with Envy24 chip and M-Audio Audiophile 2496](http://cauldronmidi.org/index.php/forum/perf-tools/7-alsa-midi-latency-test)
  * [Benchmark MIDI - check MIDI latency/jitter device performance from withing a Buildroot appliance](http://www.cauldronmidi.org/index.php/products/benchmark-midi)
 
 #### 2014
