@@ -1,4 +1,4 @@
-on non-realtime kernel
+on non-realtime kernel 5.10.40-1
 ```
 > alsa-midi-latency-test 0.0.5
 > running on Linux release 5.10.0-7-amd64 (version #1 SMP Debian 5.10.40-1 (2021-05-28)) on x86_64
