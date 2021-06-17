@@ -1,0 +1,1 @@
+to clarify, the route is from cpu through pci through firewire through ozonic, through DIN5 midicable loopback, and back through ozonic, through firewire, through pci, and back to cpu.
