@@ -1,3 +1,4 @@
+on non-realtime kernel
 ```
 > alsa-midi-latency-test 0.0.5
 > running on Linux release 5.10.0-7-amd64 (version #1 SMP Debian 5.10.40-1 (2021-05-28)) on x86_64
@@ -76,6 +77,57 @@ sample; latency_ms; latency_ms_worst
 329.9 -330.0 ms:        1 #
 
 > FAIL
-```
+
  best latency was 30.38 ms
  worst latency was 329.94 ms, which is too much.
+```
+
+on realtime kernel 5.10.40-1-rt:
+
+```
+> alsa-midi-latency-test 0.0.5
+> running on Linux release 5.10.0-7-rt-amd64 (version #1 SMP PREEMPT_RT Debian 5.10.40-1 (2021-05-28)) on x86_64
+> clock resolution: 0.000000001 s
+
+> sampling 10000 midi latency values - please wait ...
+> press Ctrl+C to abort test
+
+sample; latency_ms; latency_ms_worst
+     0;     34.810;     34.810     
+     1;     39.817;     39.817     
+     2;     40.134;     40.134     
+     4;     40.157;     40.157     
+    15;    319.941;    319.941     
+    22;    319.960;    319.960     
+    29;    319.980;    319.980     
+    36;    319.982;    319.982     
+   760;    320.004;    320.004     
+  4458;    320.020;    320.020     
+  7305;    329.793;    329.793     
+  9999;     39.998;    329.793     
+> done.
+
+> latency distribution:
+...
+ 34.8 - 34.9 ms:        1 #
+...
+ 39.8 - 39.9 ms:      401 ###
+ 39.9 - 40.0 ms:     1353 ##########
+ 40.0 - 40.1 ms:     6559 ##################################################
+ 40.1 - 40.2 ms:     1540 ############
+ 40.2 - 40.3 ms:       23 #
+...
+309.9 -310.0 ms:        1 #
+...
+310.1 -310.2 ms:        1 #
+...
+319.9 -320.0 ms:       64 #
+320.0 -320.1 ms:       56 #
+...
+329.8 -329.9 ms:        1 #
+
+> FAIL
+
+ best latency was 34.81 ms
+ worst latency was 329.79 ms, which is too much.
+```
