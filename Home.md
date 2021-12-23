@@ -2,9 +2,6 @@ For benchmarking results see "Pages" on the right side of this page.
 
 ## User Experiences - Archive
 
-#### 2015
- * [Benchmark MIDI - check MIDI latency/jitter device performance from withing a Buildroot appliance](http://www.cauldronmidi.org/index.php/products/benchmark-midi)
-
 #### 2014
 
  * [Elia - MIDI Through virtual device loopback test](https://github.com/raboof/alsa-midi-latency-test/wiki/MIDI-Through-virtual-device-loopback-test)
