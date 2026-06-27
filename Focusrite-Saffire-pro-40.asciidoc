@@ -1,4 +1,4 @@
-This seems bad I did try changing the quantum to lower values but it made no difference to this latency
+This seems bad I did try changing the quantum to lower values but it made no difference to this latency (quantum was 64 for this run and audio round trip was much better than this at ~8ms)
 
 
 > alsa-midi-latency-test 0.0.6
